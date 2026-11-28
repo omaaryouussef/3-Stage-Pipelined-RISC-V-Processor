@@ -1,0 +1,14 @@
+// t01_add_sub.mem - t01_add_sub
+// One 32-bit word per line. @hex = word index (byte address / 4).
+00700093   // 0x000: addi x1,x0,7
+FF900113   // 0x004: addi x2,x0,-7
+002081B3   // 0x008: add x3,x1,x2
+40100233   // 0x00C: sub x4,x0,x1
+800002B7   // 0x010: lui x5,0x80000
+40128333   // 0x014: sub x6,x5,x1
+005283B3   // 0x018: add x7,x5,x5
+00100073   // 0x01C: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

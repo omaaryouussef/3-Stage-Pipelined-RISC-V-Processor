@@ -1,0 +1,12 @@
+// t07_lui_auipc.mem - t07_lui_auipc
+// One 32-bit word per line. @hex = word index (byte address / 4).
+123450B7   // 0x000: lui x1,0x12345
+00000117   // 0x004: auipc x2,0x0
+00001197   // 0x008: auipc x3,0x1
+80000237   // 0x00C: lui x4,0x80000
+FFF20293   // 0x010: addi x5,x4,-1
+00100073   // 0x014: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

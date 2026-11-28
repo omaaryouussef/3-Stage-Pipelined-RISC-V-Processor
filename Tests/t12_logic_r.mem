@@ -1,0 +1,21 @@
+// t12_logic_r.mem - t12_logic_r
+// One 32-bit word per line. @hex = word index (byte address / 4).
+FFB00093   // 0x000: addi x1,x0,-5
+00300113   // 0x004: addi x2,x0,3
+0020A1B3   // 0x008: slt x3,x1,x2
+00112233   // 0x00C: slt x4,x2,x1
+0020B2B3   // 0x010: sltu x5,x1,x2
+00113333   // 0x014: sltu x6,x2,x1
+0020C3B3   // 0x018: xor x7,x1,x2
+0020E433   // 0x01C: or x8,x1,x2
+0020F4B3   // 0x020: and x9,x1,x2
+0010A533   // 0x024: slt x10,x1,x1
+002035B3   // 0x028: sltu x11,x0,x2
+80000637   // 0x02C: lui x12,0x80000
+002626B3   // 0x030: slt x13,x12,x2
+00263733   // 0x034: sltu x14,x12,x2
+00100073   // 0x038: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

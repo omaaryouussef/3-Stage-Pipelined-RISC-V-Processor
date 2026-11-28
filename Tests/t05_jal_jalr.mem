@@ -1,0 +1,16 @@
+// t05_jal_jalr.mem - t05_jal_jalr
+// One 32-bit word per line. @hex = word index (byte address / 4).
+00100093   // 0x000: addi x1,x0,1
+008002EF   // 0x004: jal x5,c <target>
+06408093   // 0x008: addi x1,x1,100
+01900113   // 0x00C: addi x2,x0,25
+00010367   // 0x010: jalr x6,0(x2)
+06408093   // 0x014: addi x1,x1,100
+00208093   // 0x018: addi x1,x1,2
+00028193   // 0x01C: addi x3,x5,0
+00030213   // 0x020: addi x4,x6,0
+00100073   // 0x024: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

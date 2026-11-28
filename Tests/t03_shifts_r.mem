@@ -1,0 +1,16 @@
+// t03_shifts_r.mem - t03_shifts_r
+// One 32-bit word per line. @hex = word index (byte address / 4).
+FFF00093   // 0x000: addi x1,x0,-1
+01F00113   // 0x004: addi x2,x0,31
+002091B3   // 0x008: sll x3,x1,x2
+0020D233   // 0x00C: srl x4,x1,x2
+4020D2B3   // 0x010: sra x5,x1,x2
+02000313   // 0x014: addi x6,x0,32
+006093B3   // 0x018: sll x7,x1,x6
+02100313   // 0x01C: addi x6,x0,33
+0060D433   // 0x020: srl x8,x1,x6
+00100073   // 0x024: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

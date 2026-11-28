@@ -1,0 +1,19 @@
+// t14_nops.mem - t14_nops
+// One 32-bit word per line. @hex = word index (byte address / 4).
+00100093   // 0x000: addi x1,x0,1
+00000073   // 0x004: ecall
+00108093   // 0x008: addi x1,x1,1
+0FF0000F   // 0x00C: .word 0x0ff0000f
+00108093   // 0x010: addi x1,x1,1
+8330000F   // 0x014: .word 0x8330000f
+00108093   // 0x018: addi x1,x1,1
+0100000F   // 0x01C: .word 0x0100000f
+00108093   // 0x020: addi x1,x1,1
+0FF00F8F   // 0x024: .word 0x0ff00f8f
+000002FB   // 0x028: .word 0x000002fb
+00008113   // 0x02C: addi x2,x1,0
+00100073   // 0x030: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

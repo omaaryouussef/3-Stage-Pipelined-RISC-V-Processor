@@ -1,0 +1,11 @@
+// t11_nop_ebreak.mem - t11_nop_ebreak
+// One 32-bit word per line. @hex = word index (byte address / 4).
+00500093   // 0x000: addi x1,x0,5
+0000000F   // 0x004: .word 0x0000000f
+00308093   // 0x008: addi x1,x1,3
+00100073   // 0x00C: ebreak
+06408093   // 0x010: addi x1,x1,100
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

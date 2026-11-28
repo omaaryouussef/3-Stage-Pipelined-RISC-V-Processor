@@ -1,0 +1,18 @@
+// t09_loads.mem - t09_loads
+// One 32-bit word per line. @hex = word index (byte address / 4).
+04000093   // 0x000: addi x1,x0,64
+00208103   // 0x004: lb x2,2(x1)
+0020C183   // 0x008: lbu x3,2(x1)
+00209203   // 0x00C: lh x4,2(x1)
+0020D283   // 0x010: lhu x5,2(x1)
+0000A303   // 0x014: lw x6,0(x1)
+00008383   // 0x018: lb x7,0(x1)
+0010C403   // 0x01C: lbu x8,1(x1)
+00100073   // 0x020: ebreak
+
+@10
+80FF7F01   // 0x040: data  2164227841 (0x80FF7F01)
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

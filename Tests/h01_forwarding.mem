@@ -1,0 +1,36 @@
+// h01_forwarding.mem - h01_forwarding
+// One 32-bit word per line. @hex = word index (byte address / 4).
+00500093   // 0x000: addi x1,x0,5
+00308113   // 0x004: addi x2,x1,3
+402001B3   // 0x008: sub x3,x0,x2
+00318233   // 0x00C: add x4,x3,x3
+00220233   // 0x010: add x4,x4,x2
+00420233   // 0x014: add x4,x4,x4
+001242B3   // 0x018: xor x5,x4,x1
+06300013   // 0x01C: addi x0,x0,99
+00000333   // 0x020: add x6,x0,x0
+20000393   // 0x024: addi x7,x0,512
+0023A023   // 0x028: sw x2,0(x7)
+FFF00413   // 0x02C: addi x8,x0,-1
+0083A223   // 0x030: sw x8,4(x7)
+0043A483   // 0x034: lw x9,4(x7)
+00300513   // 0x038: addi x10,x0,3
+00050663   // 0x03C: beq x10,x0,48 <bad>
+00300593   // 0x040: addi x11,x0,3
+00A58463   // 0x044: beq x11,x10,4c <ok1>
+00100A13   // 0x048: addi x20,x0,1
+00000617   // 0x04C: auipc x12,0x0
+01060613   // 0x050: addi x12,x12,16
+000606E7   // 0x054: jalr x13,0(x12)
+00200A13   // 0x058: addi x20,x0,2
+12345737   // 0x05C: lui x14,0x12345
+67870713   // 0x060: addi x14,x14,1656
+004007EF   // 0x064: jal x15,68 <ok3>
+00478813   // 0x068: addi x16,x15,4
+021808B3   // 0x06C: mul x17,x16,x1
+0218C933   // 0x070: div x18,x17,x1
+00100073   // 0x074: ebreak
+
+// last word of the 4 KB memory (stops simulators warning about a short file)
+@3FF
+00000000

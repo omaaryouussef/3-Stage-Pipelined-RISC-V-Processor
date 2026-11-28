@@ -1,0 +1,24 @@
+# Vivado generated output. Open the .xpr and rebuild.
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wdf
+*.bit
+*.dcp
+*.vdi
+*.ltx
+*.backup.*
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
