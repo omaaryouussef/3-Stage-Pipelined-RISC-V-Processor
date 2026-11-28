@@ -53,23 +53,6 @@ Control: `BEQ`, `BNE`, `BLT`, `BGE`, `BLTU`, `BGEU`, `JAL`, `JALR`.
 
 RV32M (`opcode` 51, `funct7` = 1): `MUL`, `MULH`, `MULHSU`, `MULHU`, `DIV`, `DIVU`, `REM`, `REMU`.
 
-## Repository layout
-
-```
-Report.pdf                  project report
-Pipelined_Datapath.png      datapath figure
-Pipelined_Datapath.excalidraw
-Tests/Assembly/             the 17 assembly programs
-Tests/*.mem                 assembled memory images (one 32-bit word per line)
-Tests/Test_traces.xlsx      register state after every instruction
-Tests/program.mem           image the processor loads
-Verilog/Pipelined_RiscV_Project.xpr
-Verilog/.../sources_1/new/  RTL
-Verilog/.../sim_1/new/      FullDatapath_tb
-Verilog/.../constrs_1/new/  Nexys A7 pin constraints
-```
-
-Vivado's cache, runs, simulation output, bitstreams, and logs are gitignored. Opening the `.xpr` regenerates them.
 
 | RTL file | Role |
 | --- | --- |
